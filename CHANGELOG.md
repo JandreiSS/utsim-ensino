@@ -6,6 +6,15 @@ As mudanças deste repositório ficam registradas aqui. O histórico de antes da
 ## [Não lançado]
 
 ### Novo
+- Medalhas e domínio dos conceitos (Ensino dinâmico, fase ED6): cada missão oferece até quatro medalhas ("De primeira", "Enxuta", "Sem dicas" e "Cientista"), que aparecem sob o resultado, com o convite para a próxima que ainda dá para ganhar, e como pontos no cartão da missão no mapa. "Domínio dos conceitos", no mapa e no glossário, mostra por conceito quantas das missões dele estão resolvidas com duas estrelas ou mais. Tudo sai do progresso do aluno: não vale nota, não vai para o professor e não aparece em prova. Textos nas cinco línguas.
+
+### Alterado
+- Usa a família pela tag v0.8.0.
+- Manual e plano (`docs/`): "Medalhas", "Domínio dos conceitos" e a seção 5.3.6.
+
+## [ensino-0.32.0] - 2026-11-30
+
+### Novo
 - Dicas que apontam (Ensino dinâmico, fase ED5): a dica de nível 2 acende na cena um anel pulsante nos objetos que as alavancas mexem, com "olhe a ocupação" ou "olhe a fila". Em "O que aconteceu", cada frase sobre um objeto do desenho ganha "ver na cena": o objeto acende e a animação vai ao instante em que a fila que o alimenta é a maior. A lista da missão, no alto, marca a previsão, o orçamento, a meta e a justificativa. Numa missão de modelagem, a estrutura do modelo é conferida ao ler o arquivo, antes de qualquer rodada. Nada disso aparece em prova. Textos nas cinco línguas.
 
 ### Alterado
