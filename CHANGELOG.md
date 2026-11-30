@@ -6,6 +6,15 @@ As mudanças deste repositório ficam registradas aqui. O histórico de antes da
 ## [Não lançado]
 
 ### Novo
+- Dicas que apontam (Ensino dinâmico, fase ED5): a dica de nível 2 acende na cena um anel pulsante nos objetos que as alavancas mexem, com "olhe a ocupação" ou "olhe a fila". Em "O que aconteceu", cada frase sobre um objeto do desenho ganha "ver na cena": o objeto acende e a animação vai ao instante em que a fila que o alimenta é a maior. A lista da missão, no alto, marca a previsão, o orçamento, a meta e a justificativa. Numa missão de modelagem, a estrutura do modelo é conferida ao ler o arquivo, antes de qualquer rodada. Nada disso aparece em prova. Textos nas cinco línguas.
+
+### Alterado
+- Usa a família pela tag v0.7.0.
+- Manual e plano (`docs/`): "A lista da missão", "Dicas que apontam" e a seção 5.3.5.
+
+## [ensino-0.31.0] - 2026-11-30
+
+### Novo
 - Prever, observar, explicar (Ensino dinâmico, fase ED4): a previsão sobre um objeto do desenho é respondida com um clique na máquina, e a cena mostra a resposta ao lado da previsão. O aluno diz quão seguro está das previsões. A partir da segunda rodada, com outras decisões, a tela pede uma aposta sobre a medida principal (melhorar, ficar igual ou piorar), e o resultado diz se ela estava certa. "Suas rodadas" mostra um ponto por rodada de nota, e um clique traz de volta as decisões daquela rodada. Uma previsão de número ganha uma régua com a resposta, o valor certo e a faixa aceita. O professor vê as apostas certas e a certeza da previsão na dica da célula da matriz. Confiança e aposta não valem ponto. Textos nas cinco línguas.
 
 ### Alterado
