@@ -6,6 +6,15 @@ As mudanças deste repositório ficam registradas aqui. O histórico de antes da
 ## [Não lançado]
 
 ### Novo
+- Prever, observar, explicar (Ensino dinâmico, fase ED4): a previsão sobre um objeto do desenho é respondida com um clique na máquina, e a cena mostra a resposta ao lado da previsão. O aluno diz quão seguro está das previsões. A partir da segunda rodada, com outras decisões, a tela pede uma aposta sobre a medida principal (melhorar, ficar igual ou piorar), e o resultado diz se ela estava certa. "Suas rodadas" mostra um ponto por rodada de nota, e um clique traz de volta as decisões daquela rodada. Uma previsão de número ganha uma régua com a resposta, o valor certo e a faixa aceita. O professor vê as apostas certas e a certeza da previsão na dica da célula da matriz. Confiança e aposta não valem ponto. Textos nas cinco línguas.
+
+### Alterado
+- Usa a família pela tag v0.6.0.
+- Manual e plano (`docs/`): "Prever em toda rodada" e a seção 5.3.4.
+
+## [ensino-0.30.0] - 2026-11-30
+
+### Novo
 - Mãos na fábrica (Ensino dinâmico, fase ED3): o cartão de cada alavanca na cena tem os botões de menos e de mais, e o custo das decisões contra o orçamento fica numa barra no alto da missão. "A fábrica ao vivo": depois de confirmar a previsão, cada mudança numa decisão roda uma replicação inteira em segundo plano e a mostra na cena e no gráfico, marcada como amostra. "Outra replicação" roda a seguinte, e cada uma vira um ponto numa faixa ao lado da meta. São as mesmas replicações da rodada que dá a nota: depois de simular, a faixa mostra a média com o intervalo. A previsão confirmada fica no progresso e volta travada. A amostra não aparece em prova, em missão que conta as rodadas, de modelagem ou só de dados, e não muda a nota. Textos nas cinco línguas.
 
 ### Alterado
