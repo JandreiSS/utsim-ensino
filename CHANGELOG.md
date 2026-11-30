@@ -6,7 +6,7 @@ As mudanças deste repositório ficam registradas aqui. O histórico de antes da
 ## [Não lançado]
 
 ### Alterado
-- Usa a família pela tag v0.2.2: a barra lateral ganha um pé, e a língua não sai mais cortada.
+- Usa a família pela tag v0.2.3. Com ela, a barra lateral ganha um pé (a língua não sai mais cortada, v0.2.2) e o editor de missões guarda a chave "Salvamento automático" de cada pacote no perfil (v0.2.3); antes, a escolha valia só enquanto o app estava aberto.
 - README: a tag da família não é mais citada no texto (ela fica no `Cargo.toml`).
 
 ## [ensino-0.27.0] - 2026-11-27
