@@ -6,6 +6,15 @@ As mudanças deste repositório ficam registradas aqui. O histórico de antes da
 ## [Não lançado]
 
 ### Novo
+- Mãos na fábrica (Ensino dinâmico, fase ED3): o cartão de cada alavanca na cena tem os botões de menos e de mais, e o custo das decisões contra o orçamento fica numa barra no alto da missão. "A fábrica ao vivo": depois de confirmar a previsão, cada mudança numa decisão roda uma replicação inteira em segundo plano e a mostra na cena e no gráfico, marcada como amostra. "Outra replicação" roda a seguinte, e cada uma vira um ponto numa faixa ao lado da meta. São as mesmas replicações da rodada que dá a nota: depois de simular, a faixa mostra a média com o intervalo. A previsão confirmada fica no progresso e volta travada. A amostra não aparece em prova, em missão que conta as rodadas, de modelagem ou só de dados, e não muda a nota. Textos nas cinco línguas.
+
+### Alterado
+- Usa a família pela tag v0.5.0.
+- Manual e plano (`docs/`): "Decidir na cena", "A fábrica ao vivo" e a seção 5.3.3.
+
+## [ensino-0.29.0] - 2026-11-30
+
+### Novo
 - A fila no tempo (Ensino dinâmico, fase ED2): sob o resultado da missão, um gráfico mostra a replicação ao longo do tempo, com as peças em espera em cada fila e as que estão no sistema. Ele acompanha a animação, e um clique ou arrasto leva a animação e a cena a outro instante. "Comparar com o estado inicial" põe o estado inicial ao lado da tentativa, na mesma escala. A tabela sob o gráfico dá a média no tempo e o máximo de cada série, antes e depois. Uma linha fina sob a cena mostra o ponto da replicação e também se arrasta. Textos nas cinco línguas.
 
 ### Alterado
