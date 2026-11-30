@@ -26,7 +26,7 @@ bash scripts/verificar.sh      # formatação, lints, testes e build; termina co
 ```
 
 Na primeira compilação, o Cargo baixa a família do GitHub, na tag fixada no `Cargo.toml`
-(hoje `v0.1.0`). Todos os crates da família usam a mesma tag.
+(para trocar: `bash scripts/atualizar-familia.sh <tag>`). Todos os crates da família usam a mesma tag.
 
 ## Mudar o núcleo junto com o app
 

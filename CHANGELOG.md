@@ -5,6 +5,10 @@ As mudanças deste repositório ficam registradas aqui. O histórico de antes da
 
 ## [Não lançado]
 
+### Alterado
+- Usa a família pela tag v0.2.2: a barra lateral ganha um pé, e a língua não sai mais cortada.
+- README: a tag da família não é mais citada no texto (ela fica no `Cargo.toml`).
+
 ## [ensino-0.27.0] - 2026-11-27
 
 ### Novo
