@@ -6,6 +6,18 @@ As mudanças deste repositório ficam registradas aqui. O histórico de antes da
 ## [Não lançado]
 
 ### Novo
+- A fila no tempo (Ensino dinâmico, fase ED2): sob o resultado da missão, um gráfico mostra a replicação ao longo do tempo, com as peças em espera em cada fila e as que estão no sistema. Ele acompanha a animação, e um clique ou arrasto leva a animação e a cena a outro instante. "Comparar com o estado inicial" põe o estado inicial ao lado da tentativa, na mesma escala. A tabela sob o gráfico dá a média no tempo e o máximo de cada série, antes e depois. Uma linha fina sob a cena mostra o ponto da replicação e também se arrasta. Textos nas cinco línguas.
+
+### Alterado
+- Usa a família pela tag v0.4.0 (que traz também a 0.3.1, do `utsim-scene`).
+- Manual e plano (`docs/`): "A fila no tempo" e a seção 5.3.2.
+
+### Corrigido
+- Na animação da rodada, a peça que está numa ligação com tempo sai do objeto de origem na partida, como o relatório da replicação conta.
+
+## [ensino-0.28.0] - 2026-11-30
+
+### Novo
 - Cena viva (Ensino dinâmico, fase ED1): depois de uma rodada, a replicação toca sobre o desenho do enunciado, que fica fixo no alto da missão enquanto o resto rola. As peças se empilham nas filas, com a contagem, e andam de um objeto para o outro. Cada máquina ganha uma luz no piso e uma etiqueta com o estado escrito e a parte do tempo em que esteve ocupada até aquele instante. Cada saída conta o que saiu. Um cartão pisca quando o conteúdo muda, e a medida corre até o valor novo. Se o aluno muda uma decisão depois da rodada, a animação sai da cena e um aviso pede nova rodada. "Soltar a cena" faz a cena rolar com a página. As missões sem cena seguem com o esquema de caixas, que nas outras fica em "Esquema da linha". Textos nas cinco línguas.
 
 ### Alterado
