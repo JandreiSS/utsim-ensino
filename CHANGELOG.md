@@ -6,6 +6,18 @@ As mudanças deste repositório ficam registradas aqui. O histórico de antes da
 ## [Não lançado]
 
 ### Novo
+- Votos pelo app dos alunos no modo aula (Ensino dinâmico, fase ED7, degrau 2): no modo aula, o professor liga "Votos pelo app" e escolhe a pasta da turma. O app de cada aluno que entrou na turma pela pasta mostra a faixa "Aula ao vivo" e as perguntas da missão. Um clique numa opção envia o voto, e dá para mudar enquanto a votação está aberta. Na tela do professor as barras se enchem sozinhas, com quantos votos chegaram e quantos faltam. "Votar de novo" abre a segunda votação nos apps. A votação fecha quando o professor sai do passo da previsão, e no confronto cada aluno vê a resposta certa ao lado do próprio voto. Para um número, cada aluno envia um palpite. Não há servidor: os votos viajam por arquivos na pasta da turma (`aula/sessao.json` e `aula/votos/<registro>.json`), e o app do professor relê a pasta a cada dois segundos. Numa pasta sincronizada pela internet, um voto pode levar até um minuto. Nada vai para o progresso, o diário ou as entregas. A faixa não aparece em prova.
+
+### Alterado
+- Usa a família pela tag v0.11.0.
+- Manual e plano (`docs/`): "Votos pelo app dos alunos", "Aula ao vivo" e a seção 5.3.8.
+
+### Corrigido
+- A etiqueta de uma previsão marcada na cena ("sua previsão", "previsão da turma") saía cortada quando a estação ficava no pé do desenho. Agora ela procura um lugar dentro da cena.
+
+## [ensino-0.34.0] - 2026-12-01
+
+### Novo
 - Modo aula no projetor (Ensino dinâmico, fase ED7, degrau 1): com o modo professor ligado, "Abrir no modo aula", no mapa ou no alto de uma missão, abre a missão na janela inteira, sem a barra lateral e com a letra maior, em cinco passos: situação, previsão, decisão, rodada e confronto. Na previsão o professor digita as mãos levantadas de cada opção, e "Votar de novo" abre a segunda votação, para depois da conversa em duplas. A opção mais votada vale como a previsão da turma e aparece na cena. Para um número, o professor digita alguns palpites. A rodada roda sozinha quando o passo chega. No confronto, os votos ficam ao lado da resposta certa, com o acerto de cada votação e o que a conversa mudou, seguidos do resultado contra a meta e das perguntas para discutir. Page Down e Page Up, as teclas do passador de slides, trocam de passo. Nada vai para o progresso nem para o diário do professor. "Guardar os votos" acrescenta os votos a `aulas/votos.csv` na pasta do perfil. Não existe em prova nem em missão de modelagem. Os alunos ainda não votam pelo próprio app.
 
 ### Alterado
