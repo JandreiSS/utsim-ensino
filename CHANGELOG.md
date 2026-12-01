@@ -6,6 +6,16 @@ As mudanças deste repositório ficam registradas aqui. O histórico de antes da
 ## [Não lançado]
 
 ### Novo
+- Cronômetro na cena (Ensino dinâmico, fase ED8, degrau 1): na missão 6.4, o aluno cronometra o posto de aperto enquanto ele roda na cena. "Marcar o início" e "Marcar o fim", sob a cena, ou a barra de espaço, registram cada ciclo, e as leituras enchem uma tabela. Embaixo dela ficam a média, o desvio padrão e o número de ciclos a cronometrar para um erro de 5 % com 95 % de confiança, calculado com a própria amostra. "Conferir com o modelo" mostra o tempo verdadeiro de cada ciclo ao lado da leitura e separa o erro de leitura do erro de amostragem. A observação é meia hora do posto: em 1× ela roda no tempo real, e quanto mais rápida, maior o erro de cada leitura. O cronômetro é prática: a amostra não vale nota e não vai para o diário. Não aparece em prova nem no modo aula.
+
+### Alterado
+- Usa a família pela tag v0.12.0.
+- Manual e plano (`docs/`): "Cronômetro na cena" e a seção 5.3.9.
+- A campanha embutida mudou (a missão 6.4 ganhou o campo `cronometro` e um parágrafo): o hash do pacote é outro. A nota das missões é a mesma.
+
+## [ensino-0.35.0] - 2026-12-01
+
+### Novo
 - Votos pelo app dos alunos no modo aula (Ensino dinâmico, fase ED7, degrau 2): no modo aula, o professor liga "Votos pelo app" e escolhe a pasta da turma. O app de cada aluno que entrou na turma pela pasta mostra a faixa "Aula ao vivo" e as perguntas da missão. Um clique numa opção envia o voto, e dá para mudar enquanto a votação está aberta. Na tela do professor as barras se enchem sozinhas, com quantos votos chegaram e quantos faltam. "Votar de novo" abre a segunda votação nos apps. A votação fecha quando o professor sai do passo da previsão, e no confronto cada aluno vê a resposta certa ao lado do próprio voto. Para um número, cada aluno envia um palpite. Não há servidor: os votos viajam por arquivos na pasta da turma (`aula/sessao.json` e `aula/votos/<registro>.json`), e o app do professor relê a pasta a cada dois segundos. Numa pasta sincronizada pela internet, um voto pode levar até um minuto. Nada vai para o progresso, o diário ou as entregas. A faixa não aparece em prova.
 
 ### Alterado
