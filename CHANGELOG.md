@@ -6,6 +6,16 @@ As mudanças deste repositório ficam registradas aqui. O histórico de antes da
 ## [Não lançado]
 
 ### Novo
+- A amostra do cronômetro vale nota (Ensino dinâmico, fase ED8, degrau 2): missão nova 6.5, "Cronometre você". Não há tempos prontos: o aluno cronometra pelo menos dez ciclos do posto de aperto na cena e, com a própria amostra, responde a quatro perguntas (a média, o tempo normal, o tempo padrão e os ciclos a cronometrar). O tempo médio do posto muda de aluno para aluno. As respostas são conferidas com a amostra do aluno, e a amostra é conferida com o posto: ela é aceita com dez leituras ou mais e a média a até 5 % do tempo verdadeiro. Antes de simular, a tela mostra só a tabela dos tempos. Depois, as contas e o tempo verdadeiro de cada ciclo. As respostas travam na primeira rodada e se abrem de novo com uma amostra diferente. A amostra vai assinada na tentativa, e a correção do professor chega à mesma nota. "Copiar os tempos" serve a uma planilha, e "Analisar no UTSim Estatística" abre o app com a amostra, quando instalado. A missão 6.5 fica fora do sorteio de prova e do modo aula.
+
+### Alterado
+- Usa a família pela tag v0.13.0.
+- Manual e plano (`docs/`): "A amostra que vale nota (missão 6.5)" e a seção 5.3.10.
+- A campanha embutida ganhou a missão 6.5: o hash do pacote é outro. A nota das outras missões é a mesma.
+
+## [ensino-0.36.0] - 2026-12-01
+
+### Novo
 - Cronômetro na cena (Ensino dinâmico, fase ED8, degrau 1): na missão 6.4, o aluno cronometra o posto de aperto enquanto ele roda na cena. "Marcar o início" e "Marcar o fim", sob a cena, ou a barra de espaço, registram cada ciclo, e as leituras enchem uma tabela. Embaixo dela ficam a média, o desvio padrão e o número de ciclos a cronometrar para um erro de 5 % com 95 % de confiança, calculado com a própria amostra. "Conferir com o modelo" mostra o tempo verdadeiro de cada ciclo ao lado da leitura e separa o erro de leitura do erro de amostragem. A observação é meia hora do posto: em 1× ela roda no tempo real, e quanto mais rápida, maior o erro de cada leitura. O cronômetro é prática: a amostra não vale nota e não vai para o diário. Não aparece em prova nem no modo aula.
 
 ### Alterado
