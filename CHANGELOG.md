@@ -6,6 +6,18 @@ As mudanças deste repositório ficam registradas aqui. O histórico de antes da
 ## [Não lançado]
 
 ### Novo
+- Paradas com pergunta (Ensino dinâmico, fase ED9, degrau 1): enquanto a replicação de uma rodada, ou da fábrica ao vivo, toca na cena, a animação para sozinha em até três instantes notáveis e um quadro sob a cena pergunta o que está acontecendo, com três respostas. Os instantes são a maior fila da rodada no seu pico, o primeiro bloqueio e a primeira quebra de uma máquina, e saem da própria replicação, sem trabalho de quem escreveu a missão. A máquina da pergunta fica acesa na cena, e depois da resposta o quadro marca a certa. A animação só para quando está tocando: um salto na linha do tempo passa por cima. As respostas não valem nota e não ficam guardadas. Não aparece em prova, no modo aula nem na observação do cronômetro. O professor desliga com `interacao: (paradas: false)` no `pacote.ron`.
+
+### Alterado
+- Usa a família pela tag v0.14.0.
+- Manual e plano (`docs/`): "Paradas com pergunta" e a seção 5.3.11.
+
+### Corrigido
+- O nome visível de um objeto `pulmao` é "Pulmão", com acento.
+
+## [ensino-0.37.0] - 2026-12-01
+
+### Novo
 - A amostra do cronômetro vale nota (Ensino dinâmico, fase ED8, degrau 2): missão nova 6.5, "Cronometre você". Não há tempos prontos: o aluno cronometra pelo menos dez ciclos do posto de aperto na cena e, com a própria amostra, responde a quatro perguntas (a média, o tempo normal, o tempo padrão e os ciclos a cronometrar). O tempo médio do posto muda de aluno para aluno. As respostas são conferidas com a amostra do aluno, e a amostra é conferida com o posto: ela é aceita com dez leituras ou mais e a média a até 5 % do tempo verdadeiro. Antes de simular, a tela mostra só a tabela dos tempos. Depois, as contas e o tempo verdadeiro de cada ciclo. As respostas travam na primeira rodada e se abrem de novo com uma amostra diferente. A amostra vai assinada na tentativa, e a correção do professor chega à mesma nota. "Copiar os tempos" serve a uma planilha, e "Analisar no UTSim Estatística" abre o app com a amostra, quando instalado. A missão 6.5 fica fora do sorteio de prova e do modo aula.
 
 ### Alterado
